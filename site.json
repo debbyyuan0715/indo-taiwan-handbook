@@ -1,0 +1,56 @@
+{
+  "name": "印尼台灣人生活手冊",
+  "tagline": "給住在印尼的台灣人：簽證、居留、領務、生活成本，每一頁都附官方或可查證的來源",
+  "lang": "zh-Hant",
+  "base_path": "/indo-taiwan-handbook",
+  "site_url": "https://debbyyuan0715.github.io",
+  "show_placeholders": true,
+  "categories": {
+    "visa": {
+      "name": "簽證與居留",
+      "desc": "入境簽證、KITAS、KITAP、延期與罰款"
+    },
+    "gov": {
+      "name": "領務與急難",
+      "desc": "駐外館處、護照、急難救助、假日"
+    },
+    "life": {
+      "name": "生活與成本",
+      "desc": "城市生活、物價、薪資、交通與通訊"
+    },
+    "money": {
+      "name": "金錢與稅務",
+      "desc": "銀行、匯款、稅號與報稅"
+    },
+    "health": {
+      "name": "醫療與保險",
+      "desc": "BPJS、醫院、保險與藥品"
+    },
+    "work": {
+      "name": "工作與勞務",
+      "desc": "工作許可、勞動法規、僱用本地員工"
+    }
+  },
+  "affiliates": {
+    "klook": {
+      "label": "Klook 體驗與交通票券",
+      "url": "",
+      "note": "TODO: 申請 Klook Affiliate 後貼上追蹤連結"
+    },
+    "agoda": {
+      "label": "Agoda 住宿",
+      "url": "",
+      "note": "TODO: 申請 Agoda Partners 後貼上追蹤連結"
+    },
+    "shopee": {
+      "label": "蝦皮購物（台灣）",
+      "url": "",
+      "note": "TODO: 申請蝦皮分潤計畫後貼上分潤連結"
+    },
+    "esim": {
+      "label": "旅用 eSIM / 網卡",
+      "url": "",
+      "note": "TODO: 選定合作商家並確認其聯盟條款後貼上連結"
+    }
+  }
+}
