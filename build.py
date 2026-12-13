@@ -98,13 +98,28 @@ def href(p):
     return SITE["base_path"] + "/" + p.lstrip("/")
 
 
+def ga_snippet():
+    gid = SITE.get("ga_measurement_id", "").strip()
+    if not gid:
+        return ""
+    return (
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
+        "<script>\n"
+        "window.dataLayer = window.dataLayer || [];\n"
+        "function gtag(){dataLayer.push(arguments);}\n"
+        "gtag('js', new Date());\n"
+        f"gtag('config', '{gid}');\n"
+        "</script>\n"
+    )
+
+
 def layout(title, desc, body, canonical_path):
     name = html.escape(SITE["name"])
     nav = "".join(f'<a href="{href("c/"+k+"/")}">{html.escape(v["name"])}</a>' for k, v in SITE["categories"].items() if k in USED_CATS)
     return f"""<!doctype html>
 <html lang="{SITE['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title>
+{ga_snippet()}<title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{SITE['site_url']}{href(canonical_path)}">
 <link rel="stylesheet" href="{href('assets/style.css')}">
@@ -211,9 +226,20 @@ def build(prod=False):
             f'<div class="grid">{cards}</div><h2 class="sec">最新文章</h2><ul class="plain">{latest}</ul>')
     (OUT / "index.html").write_text(layout(SITE["name"], SITE["tagline"], body, ""), encoding="utf-8")
     (OUT / "404.html").write_text(layout("找不到頁面", "找不到頁面", '<div class="hero"><h1>找不到這一頁</h1><p><a href="%s">回首頁</a></p></div>' % href(""), "404.html"), encoding="utf-8")
-    urls = [""] + [f'c/{k}/' for k in USED_CATS] + [f'{p["category"]}/{p["slug"]}/' for p in pages]
-    sm = "".join(f'<url><loc>{SITE["site_url"]}{href(u)}</loc></url>' for u in urls)
-    (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
+    entries = [("", max(p["updated"] for p in pages))]
+    for k in SITE["categories"]:
+        if k not in USED_CATS:
+            continue
+        entries.append((f"c/{k}/", max(p["updated"] for p in pages if p["category"] == k)))
+    entries += [(f'{p["category"]}/{p["slug"]}/', p["updated"]) for p in pages]
+    sm = "\n".join(
+        f"  <url><loc>{SITE['site_url']}{href(u)}</loc><lastmod>{lm}</lastmod></url>"
+        for u, lm in entries)
+    (OUT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f'{sm}\n'
+        '</urlset>\n', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE['site_url']}{href('sitemap.xml')}\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     print(f"built {len(pages)} pages -> {OUT}  ({'prod' if prod else 'dev, placeholders visible'})")
