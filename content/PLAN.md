@@ -8,10 +8,10 @@
 | 1 | visa-vs-kitas-vs-kitap | visa | 簽證、KITAS、KITAP 差在哪 | done |
 | 2 | teco-jakarta-semarang-consular | gov | 住三寶瓏的台灣人護照與急難救助 | done |
 | 3 | semarang-minimum-wage-umk-2026-2027 | life | 三寶瓏最低薪資 UMK | done |
-| 4 | taiwan-passport-visa-on-arrival | visa | 台灣護照入境印尼：落地簽與免簽規定 | todo |
+| 4 | taiwan-passport-visa-on-arrival | visa | 台灣護照入境印尼：落地簽與免簽規定 | done |
 | 5 | e33g-remote-worker-kitas | visa | E33G 遠距工作者 KITAS 申請重點 | todo |
 | 6 | work-kitas-process | visa | 受僱外籍人士的工作類 KITAS 流程 | todo |
-| 7 | overstay-fines-checklist | visa | 逾期居留罰款與出境前檢查表 | todo |
+| 7 | overstay-fines-checklist | visa | 逾期居留罰款與出境前檢查表 | done |
 | 8 | kitas-tax-npwp-coretax | money | KITAS 持有者的稅務：NPWP 與 Coretax 報稅 | todo |
 | 9 | tax-residency-183-days | money | 183 天稅務居民與 PER-23/PJ/2025 | todo |
 | 10 | open-bank-account-foreigner | money | 外國人開印尼銀行帳戶：BCA、Mandiri、BNI | todo |

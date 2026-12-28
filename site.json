@@ -9,15 +9,33 @@
   "categories": {
     "visa": {
       "name": "簽證與居留",
-      "desc": "入境簽證、KITAS、KITAP、延期與罰款"
+      "desc": "入境簽證、KITAS、KITAP、延期與罰款",
+      "meta": "整理台灣人在印尼的入境簽證、落地簽與 e-VOA、KITAS 和 KITAP 居留許可的差別、停留天數、延期方式與逾期居留罰款，每頁附印尼移民總局等官方來源與查核日期。",
+      "intro": [
+        "在印尼待多久、能不能工作，取決於你手上拿的是哪一種許可。觀光或短期洽公用的是落地簽（B1，線上申請的叫 e-VOA）或停留簽證；要長期工作、陪同家人或退休長住，則要申請限期居留許可（ITAS，也就是大家常說的 KITAS），住滿一定條件後才可能轉成永久居留許可（ITAP，也就是 KITAP）。",
+        "第一次來的人，建議先讀[簽證、KITAS、KITAP 差在哪](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)，用一張表看懂各種許可的停留期限和費用。準備從台灣出發的人，可以看[台灣護照入境印尼的落地簽與 e-VOA 規定](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/)；已經入境、擔心停留天數不夠的人，則可以看[逾期居留罰款與出境前檢查表](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/)。",
+        "有兩件事最容易搞混：簽證上的有效期限不等於可以停留的天數，要以入境後許可的到期日為準；另外，訪客簽證不能在印尼工作或領薪水。遇到個案狀況，請直接向所在地的移民局（Kantor Imigrasi）確認。"
+      ]
     },
     "gov": {
       "name": "領務與急難",
-      "desc": "駐外館處、護照、急難救助、假日"
+      "desc": "駐外館處、護照、急難救助、假日",
+      "meta": "住在印尼的台灣人要辦護照、文件證明或遇到急難時，該找駐印尼代表處還是駐泗水辦事處？整理兩個館處的管轄範圍、地址、電話、急難專線、領務申辦時間與休假日，出發前先查清楚。",
+      "intro": [
+        "台灣在印尼有兩個館處：雅加達的駐印尼代表處，以及泗水的駐泗水辦事處。住在哪一省，決定了你的護照和急難事務歸哪個館處管，跑錯地方會白花一天路程。",
+        "住在三寶瓏、中爪哇或雅加達的台灣人，屬於駐印尼代表處管轄。地址、電話、領務申辦時間和休假日，整理在[住三寶瓏的台灣人，護照與急難救助該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)。",
+        "建議把代表處的領事事務電話和急難救助專線存在手機裡，兩者用途不同：急難專線只處理車禍、搶劫、攸關生命安全這類緊急狀況，一般護照問題請在上班時間打辦公室電話。出門辦事前，也先打電話確認當天有開、需要準備哪些文件。"
+      ]
     },
     "life": {
       "name": "生活與成本",
-      "desc": "城市生活、物價、薪資、交通與通訊"
+      "desc": "城市生活、物價、薪資、交通與通訊",
+      "meta": "整理在印尼生活的實際成本與日常工具：三寶瓏最低薪資 UMK 的 2026 與 2027 年數字、周邊縣市比較、印尼盾換新台幣試算，以及海外台灣人可用的免費效率工具。",
+      "intro": [
+        "在印尼生活，錢的事情最需要一個可靠的基準。僱人、談薪水或估算開銷時，當地的縣市最低薪資（UMK）是最常被拿來參考的數字；而印尼盾金額很大，換算成台幣時也容易多看或少看一個零。",
+        "[三寶瓏最低薪資 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)整理了 2026 與 2027 年的數字、周邊縣市比較，頁面下方附有印尼盾換新台幣的試算工具，匯率由你填入當天的牌告匯率。",
+        "如果你是外派或長駐的台灣人，常常要和台灣對時差、寫雙語信件、整理簽證和租約文件，也可以參考[海外台商與駐外工作者的 40 個免費效率 AI 工具](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/)。之後會陸續補上生活費、交通、手機門號與回台航線等主題。"
+      ]
     },
     "money": {
       "name": "金錢與稅務",
@@ -53,5 +71,12 @@
       "url": "",
       "note": "TODO: 選定合作商家並確認其聯盟條款後貼上連結"
     }
-  }
+  },
+  "home_title": "印尼台灣人生活手冊｜簽證、居留、領務與在印尼生活實用指南",
+  "home_description": "給在印尼工作、外派或長住的台灣人：整理入境簽證與落地簽、KITAS 居留、駐印尼代表處領務與急難救助、三寶瓏薪資與生活成本，每頁附官方來源與查核日期。",
+  "home_intro": [
+    "剛到印尼，或已經在這裡工作一段時間，最常卡住的往往是同一類問題：這次入境該辦落地簽還是先申請簽證、KITAS 到期前要做什麼、護照快過期或遇到急難要找哪個館處、薪水跟生活費怎麼換算成台幣。這個手冊把這些問題一頁一頁整理好，先講結論，再附上表格、檢查清單和官方出處。",
+    "目前內容分成簽證與居留、領務與急難、生活與成本三類。簽證類可以先看[簽證、KITAS、KITAP 差在哪](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)，弄清楚入境許可和居留許可的差別；領務類整理了[住三寶瓏的台灣人該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)；生活類則有[三寶瓏最低薪資 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)和換算工具。",
+    "印尼的簽證費用、停留天數和各地薪資都會調整，所以每頁底部都列出資料來源和讀取日期。要付款、送件或簽合約之前，請再對一次官方最新公告。"
+  ]
 }

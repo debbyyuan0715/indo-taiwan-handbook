@@ -3,7 +3,8 @@ title: 三寶瓏最低薪資 UMK：2026 年 Rp3,701,709，2027 年調到 Rp4,011
 slug: semarang-minimum-wage-umk-2026-2027
 category: life
 description: 中爪哇省長已公布 2027 年各縣市最低薪資，三寶瓏市是全省最高。整理 2026 與 2027 年數字、周邊縣市比較，並附印尼盾換新台幣試算工具。
-updated: 2026-12-06
+updated: 2026-12-28
+published: 2026-12-06
 affiliate:
 sources:
   - 三寶瓏市政府 PPID：Upah Minimum Kabupaten Kota (UMK) di Provinsi Jawa Tengah Tahun 2026（Kepgub 100.3.3.1/505 Tahun 2025） | https://ppid.semarangkota.go.id/upah-minimum-kabupaten-kota-umk-di-provinsi-jawa-tengah-tahun-2026/ | 2026-12-06
@@ -51,6 +52,21 @@ UpToGo 整理的印尼勞動規定指出：企業必須發放相當於一個月�
 匯率每天在變，所以本站不內建匯率，請自行填入當天牌告匯率。
 
 {{calc:idr-twd}}
+
+## 這個數字可以怎麼用
+
+- **評估人事成本**：UMK 是底薪的下限。僱人時還要把 THR 和 BPJS 等法定負擔一起算，才接近實際支出。
+- **看懂薪資單或合約**：合約上的底薪不應低於工作地點當年的 UMK。工廠若在肯達爾或德馬克，適用的是該縣的 UMK，不是三寶瓏市的數字。
+- **估算生活費**：最低薪資反映的是當地一般勞工的薪資基準，外派人員的房租、子女教育和交通通常另計，不能直接當成生活費。
+
+## 相關閱讀
+
+- 在印尼工作需要的居留許可，看[印尼簽證、KITAS、KITAP 差在哪](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)。
+- 外派生活中整理信件、行程與文件的工具，看[海外台商與駐外工作者的 40 個免費效率 AI 工具](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/)。
+
+## 最後查核
+
+本頁數字依 2026-12-06 讀取的來源整理，2026-12-28 再次檢查內容與連結。2027 年數字仍以新聞報導引述的省長決定為依據，簽約前請以中爪哇省政府公告的決定原文為準。
 
 ## 注意
 

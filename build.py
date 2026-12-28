@@ -45,7 +45,10 @@ def parse_page(path):
 
 def inline(t):
     t = html.escape(t, quote=False)
-    t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2" rel="noopener nofollow">\1</a>', t)
+    def _a(m):
+        rel = "noopener" if m.group(2).startswith(SITE["site_url"] + SITE["base_path"]) else "noopener nofollow"
+        return f'<a href="{m.group(2)}" rel="{rel}">{m.group(1)}</a>'
+    t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", _a, t)
     t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
     return t
@@ -58,7 +61,7 @@ def md(body):
         if not ln.strip():
             i += 1
         elif ln.startswith("{{calc:idr-twd}}"):
-            out.append('<div class="calc" data-calc="idr-twd"><b>印尼盾 → 新台幣試算</b>'
+            out.append('<div class="calc" data-calc="idr-twd"><b>印尼盾換新台幣試算</b>'
                        '<label>金額（IDR）</label><input name="idr" inputmode="numeric" placeholder="例如 4011616">'
                        '<label>匯率（1 IDR = ? TWD，請自行填入當日牌告匯率）</label><input name="rate" inputmode="decimal" placeholder="例如 0.002">'
                        '<output>請輸入印尼盾金額與匯率</output></div>')
@@ -77,6 +80,11 @@ def md(body):
             while i < len(lines) and lines[i].startswith("- "):
                 buf.append(f"<li>{inline(lines[i][2:])}</li>"); i += 1
             out.append("<ul>" + "".join(buf) + "</ul>")
+        elif re.match(r"\d+\. ", ln):
+            buf = []
+            while i < len(lines) and re.match(r"\d+\. ", lines[i]):
+                buf.append(f"<li>{inline(re.sub(r'^\d+\. ', '', lines[i]))}</li>"); i += 1
+            out.append("<ol>" + "".join(buf) + "</ol>")
         elif ln.startswith("|"):
             rows = []
             while i < len(lines) and lines[i].startswith("|"):
@@ -88,7 +96,7 @@ def md(body):
             out.append(t + "</tbody></table></div>")
         else:
             buf = []
-            while i < len(lines) and lines[i].strip() and not re.match(r"(#{2,3} |> |- |\||\{\{)", lines[i]):
+            while i < len(lines) and lines[i].strip() and not re.match(r"(#{2,3} |> |- |\d+\. |\||\{\{)", lines[i]):
                 buf.append(lines[i]); i += 1
             out.append(f"<p>{inline(' '.join(buf))}</p>")
     return "\n".join(out)
@@ -113,7 +121,21 @@ def ga_snippet():
     )
 
 
-def layout(title, desc, body, canonical_path):
+def abs_url(p):
+    return SITE["site_url"] + href(p)
+
+
+def jsonld(data):
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+
+
+def breadcrumbs(items):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": n + 1, "name": name, "item": abs_url(path)}
+        for n, (name, path) in enumerate(items)]}
+
+
+def layout(title, desc, body, canonical_path, ld=None, noindex=False):
     name = html.escape(SITE["name"])
     nav = "".join(f'<a href="{href("c/"+k+"/")}">{html.escape(v["name"])}</a>' for k, v in SITE["categories"].items() if k in USED_CATS)
     return f"""<!doctype html>
@@ -123,6 +145,7 @@ def layout(title, desc, body, canonical_path):
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{SITE['site_url']}{href(canonical_path)}">
 <link rel="stylesheet" href="{href('assets/style.css')}">
+{'<meta name="robots" content="noindex">' + chr(10) if noindex else ''}{''.join(jsonld(d) for d in (ld or []))}
 </head><body>
 <header class="site"><div class="wrap"><a class="brand" href="{href('')}">{name}</a><nav class="top">{nav}</nav></div></header>
 <main class="wrap">{body}</main>
@@ -207,25 +230,45 @@ def build(prod=False):
                 f'<section class="sources"><h2>資料來源</h2><ol>{src}</ol></section></article>{rel}')
         d = OUT / pg["category"] / pg["slug"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(layout(f'{pg["title"]}｜{SITE["name"]}', pg["description"], body, f'{pg["category"]}/{pg["slug"]}/'), encoding="utf-8")
+        apath = f'{pg["category"]}/{pg["slug"]}/'
+        article_ld = {"@context": "https://schema.org", "@type": "Article", "headline": pg["title"],
+                      "description": pg["description"], "inLanguage": SITE["lang"],
+                      "dateModified": pg["updated"], "datePublished": pg.get("published", pg["updated"]),
+                      "mainEntityOfPage": abs_url(apath),
+                      "author": {"@type": "Organization", "name": SITE["name"], "url": abs_url("")},
+                      "publisher": {"@type": "Organization", "name": SITE["name"], "url": abs_url("")}}
+        crumb_ld = breadcrumbs([("首頁", ""), (cat["name"], "c/" + pg["category"] + "/"), (pg["title"], apath)])
+        (d / "index.html").write_text(layout(f'{pg["title"]}｜{SITE["name"]}', pg["description"], body, apath, ld=[article_ld, crumb_ld]), encoding="utf-8")
 
     for k, v in SITE["categories"].items():
         if k not in USED_CATS:
             continue
         items = "".join(li(p) for p in pages if p["category"] == k)
-        body = f'<div class="hero"><h1>{html.escape(v["name"])}</h1><p>{html.escape(v["desc"])}</p></div><ul class="plain">{items}</ul>'
+        intro = "".join(f"<p>{inline(par)}</p>" for par in v.get("intro", []) if par.strip())
+        guide = f'<section class="catintro">{intro}</section>' if intro else ""
+        others = "".join(f'<li><a href="{href("c/" + kk + "/")}">{html.escape(vv["name"])}</a></li>'
+                         for kk, vv in SITE["categories"].items() if kk in USED_CATS and kk != k)
+        other_html = f'<h2 class="sec">其他分類</h2><ul class="plain">{others}</ul>' if others else ""
+        body = (f'<div class="crumb"><a href="{href("")}">首頁</a> › {html.escape(v["name"])}</div>'
+                f'<div class="hero"><h1>{html.escape(v["name"])}</h1><p>{html.escape(v["desc"])}</p></div>'
+                f'{guide}<h2 class="sec">本分類文章</h2><ul class="plain">{items}</ul>{other_html}')
         d = OUT / "c" / k
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(layout(f'{v["name"]}｜{SITE["name"]}', v["desc"], body, f"c/{k}/"), encoding="utf-8")
+        crumb_ld = breadcrumbs([("首頁", ""), (v["name"], f"c/{k}/")])
+        (d / "index.html").write_text(layout(f'{v["name"]}｜{SITE["name"]}', v.get("meta", v["desc"]), body, f"c/{k}/", ld=[crumb_ld]), encoding="utf-8")
 
     cards = "".join(
         f'<a class="card" href="{href("c/"+k+"/")}"><b>{html.escape(v["name"])}</b><span>{html.escape(v["desc"])}</span></a>'
         for k, v in SITE["categories"].items() if k in USED_CATS)
     latest = "".join(li(p) for p in pages[:8])
+    home_intro = "".join(f"<p>{inline(par)}</p>" for par in SITE.get("home_intro", []))
+    home_intro = f'<section class="homeintro">{home_intro}</section>' if home_intro else ""
     body = (f'<div class="hero"><h1>{html.escape(SITE["name"])}</h1><p>{html.escape(SITE["tagline"])}</p></div>'
-            f'<div class="grid">{cards}</div><h2 class="sec">最新文章</h2><ul class="plain">{latest}</ul>')
-    (OUT / "index.html").write_text(layout(SITE["name"], SITE["tagline"], body, ""), encoding="utf-8")
-    (OUT / "404.html").write_text(layout("找不到頁面", "找不到頁面", '<div class="hero"><h1>找不到這一頁</h1><p><a href="%s">回首頁</a></p></div>' % href(""), "404.html"), encoding="utf-8")
+            f'{home_intro}<h2 class="sec">依主題找資料</h2><div class="grid">{cards}</div><h2 class="sec">最新文章</h2><ul class="plain">{latest}</ul>')
+    site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"],
+               "url": abs_url(""), "description": SITE.get("home_description", SITE["tagline"]), "inLanguage": SITE["lang"]}
+    (OUT / "index.html").write_text(layout(SITE.get("home_title", SITE["name"]), SITE.get("home_description", SITE["tagline"]), body, "", ld=[site_ld]), encoding="utf-8")
+    (OUT / "404.html").write_text(layout("找不到頁面", "找不到頁面", '<div class="hero"><h1>找不到這一頁</h1><p><a href="%s">回首頁</a></p></div>' % href(""), "404.html", noindex=True), encoding="utf-8")
     entries = [("", max(p["updated"] for p in pages))]
     for k in SITE["categories"]:
         if k not in USED_CATS:

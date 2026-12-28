@@ -3,7 +3,8 @@ title: 海外台商與駐外工作者的 40 個免費效率 AI 工具：跨時�
 slug: overseas-taiwanese-free-ai-productivity-tools
 category: life
 description: 整理 40 個免費 AI 工具，幫住在海外的台灣人處理跨時區行程、中英與中印雙語信件草稿、忘記取消的訂閱扣款，並在自己電腦上整理簽證、居留與合約 PDF。
-updated: 2026-12-25
+updated: 2026-12-28
+published: 2026-12-25
 affiliate:
 sources:
   - Calendar Coordinator（Grok Bot 官方免費範本，徵才與人資） | https://x.ai/bot/s634fd63ee875502d8df9 | 2026-12-25
@@ -332,3 +333,6 @@ sources:
 ## 延伸閱讀
 
 - [印尼簽證、KITAS、KITAP 差在哪？](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)
+- [台灣護照入境印尼：落地簽與 e-VOA 規定](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/)
+- [住三寶瓏的台灣人，護照與急難救助該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)
+- [三寶瓏最低薪資 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)

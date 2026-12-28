@@ -3,7 +3,8 @@ title: 印尼簽證、KITAS、KITAP 差在哪？一張表看懂停留期限與�
 slug: visa-vs-kitas-vs-kitap
 category: visa
 description: 簽證決定你能不能入境，居留許可決定你能待多久。整理 B1、C1、D1、KITAS、KITAP 的差別、官方公布費用，以及逾期居留的罰則。
-updated: 2026-12-06
+updated: 2026-12-28
+published: 2026-12-06
 affiliate: klook,agoda
 sources:
   - Indokitas：Visit Visa vs KITAS vs KITAP（轉引印尼移民總局 B1/C1/D1/ITAS/ITAP 官方頁，2026-12-01 核對） | https://indokitas.com/guides/visit-visa-vs-kitas-vs-kitap-differences/ | 2026-12-06
@@ -53,6 +54,13 @@ sources:
 - **逾期 60 天以上：** 依 Panduan Warga，會被驅逐出境並禁止入境。
 - **申報義務：** 外國人的身分、國籍、職業、擔保人或住址有變動，須向當地移民局報告。依同一來源，2026 年 1 月 2 日施行的《刑罰調整法 2026 年第 1 號》後，違反此義務最高可處 Rp10,000,000 罰款，不涉及監禁。
 
-## 想繼續了解
+## 依你的情況，下一步看哪一頁
 
-- 還沒查證、本站之後會補的問題：台灣護照持有者的落地簽／免簽規定、E33G 遠距工作者 KITAS、工作類 KITAS 的流程。在補上之前，請直接查印尼移民總局官網。
+- **準備從台灣出發、短期停留**：台灣護照不能免簽入境印尼，要用落地簽或線上申請的 e-VOA。申請步驟、需要準備的資料和入境卡，看[台灣護照入境印尼：落地簽與 e-VOA 規定](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/)。
+- **已經在印尼，擔心停留期限不夠**：先確認到期日，再決定延期或準時出境。罰款怎麼算、出境前要檢查什麼，看[印尼逾期居留罰款與出境前檢查表](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/)。
+- **要在印尼長期工作**：工作類 KITAS 需要雇主或擔保人配合，流程和 E33G 遠距工作者 KITAS 本站之後會另外整理。在那之前，請直接查印尼移民總局官網與官方 e-Visa 網站。
+- **護照、文件或急難要找台灣館處**：看[住三寶瓏的台灣人，護照與急難救助該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)。
+
+## 最後查核
+
+本頁費用與規定依 2026-12-06 讀取的來源整理，2026-12-28 再次檢查頁面內容與內部連結。印尼移民總局官網當天無法從本站的檢查環境開啟，費用若有調整，請以[印尼官方 e-Visa 網站](https://evisa.imigrasi.go.id/)與[印尼移民總局官網](https://www.imigrasi.go.id)的最新公告為準。
