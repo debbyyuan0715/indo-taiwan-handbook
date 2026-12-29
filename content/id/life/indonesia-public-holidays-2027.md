@@ -69,7 +69,7 @@ Jadi orang Taiwan yang bekerja di pabrik atau kantor jangan langsung menganggap 
 Hitungan di bawah memakai “akhir pekan plus libur nasional plus cuti bersama”. Jika perusahaan tidak mengambil cuti bersama, libur menjadi lebih pendek. Sesuaikan dengan kalender perusahaan.
 
 - **Tahun Baru: 1 Januari (Jumat) sampai 3 Januari (Minggu), 3 hari.**
-- **Isra Mikraj: 5 Januari (Selasa).** Ambil cuti 4 Januari (Senin), maka bisa libur dari 2 Januari sampai 5 Januari.
+- **Isra Mikraj: 5 Januari (Selasa).** Ambil cuti 4 Januari (Senin), ditambah libur Tahun Baru, maka bisa libur dari 1 Januari sampai 5 Januari, total 5 hari.
 - **Tahun Baru Imlek: 5 Februari (Jumat) sampai 7 Februari (Minggu), 3 hari.** Ini rentang yang paling mudah disambungkan untuk pulang merayakan Imlek.
 - **Libur panjang Idul Fitri: 6 Maret (Sabtu) sampai 15 Maret (Senin), 10 hari.** Nyepi, Idul Fitri, dan 3 hari cuti bersama tersambung menjadi satu rentang, yang terpanjang sepanjang tahun.
 - **Sekitar Paskah: 25 Maret (Kamis) sampai 28 Maret (Minggu), 4 hari.**

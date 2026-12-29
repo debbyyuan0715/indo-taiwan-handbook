@@ -69,7 +69,7 @@ Por isso, taiwaneses que trabalham em fábrica ou empresa não devem achar que u
 As contas abaixo somam fim de semana, feriado nacional e licença coletiva. Se a empresa não observar a licença coletiva, o intervalo fica mais curto. Ajuste ao calendário da empresa.
 
 - **Ano-Novo: de 1º de janeiro (sexta) a 3 de janeiro (domingo), 3 dias.**
-- **Isra Mikraj: 5 de janeiro (terça).** Tire folga em 4 de janeiro (segunda) e dá para descansar de 2 de janeiro a 5 de janeiro.
+- **Isra Mikraj: 5 de janeiro (terça).** Tire folga em 4 de janeiro (segunda) e, junto com o feriado de Ano-Novo, dá para descansar de 1º de janeiro a 5 de janeiro, 5 dias no total.
 - **Ano-Novo Lunar: de 5 de fevereiro (sexta) a 7 de fevereiro (domingo), 3 dias.** Este é o trecho mais fácil para voltar a Taiwan na festa.
 - **Feriado longo do Idul Fitri: de 6 de março (sábado) a 15 de março (segunda), 10 dias.** Nyepi, Idul Fitri e 3 dias de licença coletiva se juntam num único bloco, o mais longo do ano.
 - **Em volta da Páscoa: de 25 de março (quinta) a 28 de março (domingo), 4 dias.**

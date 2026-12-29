@@ -69,7 +69,7 @@ So Taiwanese staff in a factory or company should not assume a red calendar date
 The counts below assume weekends plus national holidays plus collective leave. If the company does not take collective leave, the break is shorter. Adjust to the company calendar.
 
 - **New Year: 1 January (Friday) to 3 January (Sunday), 3 days.**
-- **Isra Mikraj: 5 January (Tuesday).** Take 4 January (Monday) off and you can rest from 2 January to 5 January.
+- **Isra Mikraj: 5 January (Tuesday).** Take 4 January (Monday) off and, together with the New Year break, you can rest from 1 January to 5 January, 5 days in all.
 - **Lunar New Year: 5 February (Friday) to 7 February (Sunday), 3 days.** This is the easiest stretch for a trip home for the festival.
 - **Idul Fitri long break: 6 March (Saturday) to 15 March (Monday), 10 days.** Nyepi, Idul Fitri, and 3 collective leave days join into one block, the longest of the year.
 - **Around Easter: 25 March (Thursday) to 28 March (Sunday), 4 days.**
