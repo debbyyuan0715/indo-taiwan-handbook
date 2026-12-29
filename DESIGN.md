@@ -4,7 +4,8 @@
 - 主色：品牌綠 #0b6e4f（頁首、連結、區塊標題左邊線），深綠 #084c37（滑過連結、卡片標題）。
 - 輔色與背景：背景米白 #fafaf7，內文 #1d2327，次要文字 #5d6b73，線條 #e2e5e0，卡片白 #fff。
 - 提示框：引用框底色 #fff6dd、左邊線 #e5c76b；表頭 #f0f3ef；開發版聯盟占位框是紅色虛線 #c0392b。
-- 字體：系統字 -apple-system、Noto Sans TC、PingFang TC、Microsoft JhengHei，不另外載入網路字型。
+- 字體：系統字 -apple-system、Noto Sans TC、PingFang TC、Microsoft JhengHei、Noto Sans JP、Hiragino Sans、Yu Gothic，不另外載入網路字型。
+- 語言切換：頁首右側以文字連結列出五種語言，目前語言加粗並加底線，不另做下拉選單。
 - 字級：內文 16px、行高 1.75；首頁大標 1.75rem，寬度 640px 以上放大到 2.1rem；文章標題 1.6rem。
 - 版面：內容最寬 760px 置中，左右留 18px；分類卡片用格線，每格最小 220px。
 - 間距與圓角：卡片圓角 12px，表格外框 8px，提示框 6px，聯盟框與計算機 10px。

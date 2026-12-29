@@ -1,14 +1,22 @@
 :root{--bg:#fafaf7;--fg:#1d2327;--muted:#5d6b73;--brand:#0b6e4f;--brand-d:#084c37;--line:#e2e5e0;--card:#fff;--warn:#fff6dd;--warn-b:#e5c76b}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}
 a{color:var(--brand)}a:hover{color:var(--brand-d)}
 .wrap{max-width:760px;margin:0 auto;padding:0 18px}
+img,table{max-width:100%}
+p,li,h1,h2,h3,small{overflow-wrap:anywhere}
 header.site{background:var(--brand);color:#fff}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;flex-wrap:wrap}
 header.site a{color:#fff;text-decoration:none}
 .brand{font-weight:700;font-size:1.1rem}
 nav.top a{margin-left:14px;font-size:.92rem;opacity:.92}
+nav.langs{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+nav.langs a{font-size:.82rem;opacity:.92;padding:2px 0;border-bottom:1px solid transparent}
+nav.langs a:hover,nav.langs a:focus-visible{opacity:1;border-bottom-color:#fff}
+nav.langs a[aria-current="page"]{font-weight:700;opacity:1;border-bottom-color:#fff}
+nav.langs a:focus-visible,header.site a:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+main a:focus-visible,footer a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .hero{padding:36px 0 18px}
 .hero h1{font-size:1.75rem;line-height:1.35;margin:0 0 10px}
 .hero p{color:var(--muted);margin:0}

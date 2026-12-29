@@ -1,82 +1,473 @@
 {
-  "name": "印尼台灣人生活手冊",
-  "tagline": "給住在印尼的台灣人：簽證、居留、領務、生活成本，每一頁都附官方或可查證的來源",
-  "lang": "zh-Hant",
+  "default_lang": "zh-Hant",
+  "langs": ["zh-Hant", "en", "id", "ja", "pt-BR"],
   "base_path": "/indo-taiwan-handbook",
   "site_url": "https://debbyyuan0715.github.io",
   "ga_measurement_id": "G-FPJ66PHTX3",
   "show_placeholders": true,
-  "categories": {
-    "visa": {
-      "name": "簽證與居留",
-      "desc": "入境簽證、KITAS、KITAP、延期與罰款",
-      "meta": "整理台灣人在印尼的入境簽證、落地簽與 e-VOA、KITAS 和 KITAP 居留許可的差別、停留天數、延期方式與逾期居留罰款，每頁附印尼移民總局等官方來源與查核日期。",
-      "intro": [
-        "在印尼待多久、能不能工作，取決於你手上拿的是哪一種許可。觀光或短期洽公用的是落地簽（B1，線上申請的叫 e-VOA）或停留簽證；要長期工作、陪同家人或退休長住，則要申請限期居留許可（ITAS，也就是大家常說的 KITAS），住滿一定條件後才可能轉成永久居留許可（ITAP，也就是 KITAP）。",
-        "第一次來的人，建議先讀[簽證、KITAS、KITAP 差在哪](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)，用一張表看懂各種許可的停留期限和費用。準備從台灣出發的人，可以看[台灣護照入境印尼的落地簽與 e-VOA 規定](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/)；已經入境、擔心停留天數不夠的人，則可以看[逾期居留罰款與出境前檢查表](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/)。",
-        "有兩件事最容易搞混：簽證上的有效期限不等於可以停留的天數，要以入境後許可的到期日為準；另外，訪客簽證不能在印尼工作或領薪水。遇到個案狀況，請直接向所在地的移民局（Kantor Imigrasi）確認。"
-      ]
-    },
-    "gov": {
-      "name": "領務與急難",
-      "desc": "駐外館處、護照、急難救助、假日",
-      "meta": "住在印尼的台灣人要辦護照、文件證明或遇到急難時，該找駐印尼代表處還是駐泗水辦事處？整理兩個館處的管轄範圍、地址、電話、急難專線、領務申辦時間與休假日，出發前先查清楚。",
-      "intro": [
-        "台灣在印尼有兩個館處：雅加達的駐印尼代表處，以及泗水的駐泗水辦事處。住在哪一省，決定了你的護照和急難事務歸哪個館處管，跑錯地方會白花一天路程。",
-        "住在三寶瓏、中爪哇或雅加達的台灣人，屬於駐印尼代表處管轄。地址、電話、領務申辦時間和休假日，整理在[住三寶瓏的台灣人，護照與急難救助該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)。",
-        "建議把代表處的領事事務電話和急難救助專線存在手機裡，兩者用途不同：急難專線只處理車禍、搶劫、攸關生命安全這類緊急狀況，一般護照問題請在上班時間打辦公室電話。出門辦事前，也先打電話確認當天有開、需要準備哪些文件。"
-      ]
-    },
-    "life": {
-      "name": "生活與成本",
-      "desc": "城市生活、物價、薪資、交通與通訊",
-      "meta": "整理在印尼生活的實際成本與日常工具：三寶瓏最低薪資 UMK 的 2026 與 2027 年數字、周邊縣市比較、印尼盾換新台幣試算，以及海外台灣人可用的免費效率工具。",
-      "intro": [
-        "在印尼生活，錢的事情最需要一個可靠的基準。僱人、談薪水或估算開銷時，當地的縣市最低薪資（UMK）是最常被拿來參考的數字；而印尼盾金額很大，換算成台幣時也容易多看或少看一個零。",
-        "[三寶瓏最低薪資 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)整理了 2026 與 2027 年的數字、周邊縣市比較，頁面下方附有印尼盾換新台幣的試算工具，匯率由你填入當天的牌告匯率。",
-        "如果你是外派或長駐的台灣人，常常要和台灣對時差、寫雙語信件、整理簽證和租約文件，也可以參考[海外台商與駐外工作者的 40 個免費效率 AI 工具](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/)。之後會陸續補上生活費、交通、手機門號與回台航線等主題。"
-      ]
-    },
-    "money": {
-      "name": "金錢與稅務",
-      "desc": "銀行、匯款、稅號與報稅"
-    },
-    "health": {
-      "name": "醫療與保險",
-      "desc": "BPJS、醫院、保險與藥品"
-    },
-    "work": {
-      "name": "工作與勞務",
-      "desc": "工作許可、勞動法規、僱用本地員工"
-    }
-  },
   "affiliates": {
     "klook": {
-      "label": "Klook 體驗與交通票券",
       "url": "",
       "note": "TODO: 申請 Klook Affiliate 後貼上追蹤連結"
     },
     "agoda": {
-      "label": "Agoda 住宿",
       "url": "",
       "note": "TODO: 申請 Agoda Partners 後貼上追蹤連結"
     },
     "shopee": {
-      "label": "蝦皮購物（台灣）",
       "url": "",
       "note": "TODO: 申請蝦皮分潤計畫後貼上分潤連結"
     },
     "esim": {
-      "label": "旅用 eSIM / 網卡",
       "url": "",
       "note": "TODO: 選定合作商家並確認其聯盟條款後貼上連結"
     }
   },
-  "home_title": "印尼台灣人生活手冊｜簽證、居留、領務與在印尼生活實用指南",
-  "home_description": "給在印尼工作、外派或長住的台灣人：整理入境簽證與落地簽、KITAS 居留、駐印尼代表處領務與急難救助、三寶瓏薪資與生活成本，每頁附官方來源與查核日期。",
-  "home_intro": [
-    "剛到印尼，或已經在這裡工作一段時間，最常卡住的往往是同一類問題：這次入境該辦落地簽還是先申請簽證、KITAS 到期前要做什麼、護照快過期或遇到急難要找哪個館處、薪水跟生活費怎麼換算成台幣。這個手冊把這些問題一頁一頁整理好，先講結論，再附上表格、檢查清單和官方出處。",
-    "目前內容分成簽證與居留、領務與急難、生活與成本三類。簽證類可以先看[簽證、KITAS、KITAP 差在哪](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)，弄清楚入境許可和居留許可的差別；領務類整理了[住三寶瓏的台灣人該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)；生活類則有[三寶瓏最低薪資 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)和換算工具。",
-    "印尼的簽證費用、停留天數和各地薪資都會調整，所以每頁底部都列出資料來源和讀取日期。要付款、送件或簽合約之前，請再對一次官方最新公告。"
-  ]
+  "i18n": {
+    "zh-Hant": {
+      "native_name": "繁體中文",
+      "html_lang": "zh-Hant",
+      "name": "印尼台灣人生活手冊",
+      "tagline": "給住在印尼的台灣人：簽證、居留、領務、生活成本，每一頁都附官方或可查證的來源",
+      "home_title": "印尼台灣人生活手冊｜簽證、居留、領務與在印尼生活實用指南",
+      "home_description": "給在印尼工作、外派或長住的台灣人：整理入境簽證與落地簽、KITAS 居留、駐印尼代表處領務與急難救助、三寶瓏薪資與生活成本，每頁附官方來源與查核日期。",
+      "home_intro": [
+        "剛到印尼，或已經在這裡工作一段時間，最常卡住的往往是同一類問題：這次入境該辦落地簽還是先申請簽證、KITAS 到期前要做什麼、護照快過期或遇到急難要找哪個館處、薪水跟生活費怎麼換算成台幣。這個手冊把這些問題一頁一頁整理好，先講結論，再附上表格、檢查清單和官方出處。",
+        "目前內容分成簽證與居留、領務與急難、生活與成本三類。簽證類可以先看[簽證、KITAS、KITAP 差在哪](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)，弄清楚入境許可和居留許可的差別；領務類整理了[住三寶瓏的台灣人該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)；生活類則有[三寶瓏最低薪資 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)和換算工具。",
+        "印尼的簽證費用、停留天數和各地薪資都會調整，所以每頁底部都列出資料來源和讀取日期。要付款、送件或簽合約之前，請再對一次官方最新公告。"
+      ],
+      "categories": {
+        "visa": {
+          "name": "簽證與居留",
+          "desc": "入境簽證、KITAS、KITAP、延期與罰款",
+          "meta": "整理台灣人在印尼的入境簽證、落地簽與 e-VOA、KITAS 和 KITAP 居留許可的差別、停留天數、延期方式與逾期居留罰款，每頁附印尼移民總局等官方來源與查核日期。",
+          "intro": [
+            "在印尼待多久、能不能工作，取決於你手上拿的是哪一種許可。觀光或短期洽公用的是落地簽（B1，線上申請的叫 e-VOA）或停留簽證；要長期工作、陪同家人或退休長住，則要申請限期居留許可（ITAS，也就是大家常說的 KITAS），住滿一定條件後才可能轉成永久居留許可（ITAP，也就是 KITAP）。",
+            "第一次來的人，建議先讀[簽證、KITAS、KITAP 差在哪](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)，用一張表看懂各種許可的停留期限和費用。準備從台灣出發的人，可以看[台灣護照入境印尼的落地簽與 e-VOA 規定](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/)；已經入境、擔心停留天數不夠的人，則可以看[逾期居留罰款與出境前檢查表](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/)。",
+            "有兩件事最容易搞混：簽證上的有效期限不等於可以停留的天數，要以入境後許可的到期日為準；另外，訪客簽證不能在印尼工作或領薪水。遇到個案狀況，請直接向所在地的移民局（Kantor Imigrasi）確認。"
+          ]
+        },
+        "gov": {
+          "name": "領務與急難",
+          "desc": "駐外館處、護照、急難救助、假日",
+          "meta": "住在印尼的台灣人要辦護照、文件證明或遇到急難時，該找駐印尼代表處還是駐泗水辦事處？整理兩個館處的管轄範圍、地址、電話、急難專線、領務申辦時間與休假日，出發前先查清楚。",
+          "intro": [
+            "台灣在印尼有兩個館處：雅加達的駐印尼代表處，以及泗水的駐泗水辦事處。住在哪一省，決定了你的護照和急難事務歸哪個館處管，跑錯地方會白花一天路程。",
+            "住在三寶瓏、中爪哇或雅加達的台灣人，屬於駐印尼代表處管轄。地址、電話、領務申辦時間和休假日，整理在[住三寶瓏的台灣人，護照與急難救助該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)。",
+            "建議把代表處的領事事務電話和急難救助專線存在手機裡，兩者用途不同：急難專線只處理車禍、搶劫、攸關生命安全這類緊急狀況，一般護照問題請在上班時間打辦公室電話。出門辦事前，也先打電話確認當天有開、需要準備哪些文件。"
+          ]
+        },
+        "life": {
+          "name": "生活與成本",
+          "desc": "城市生活、物價、薪資、交通與通訊",
+          "meta": "整理在印尼生活的實際成本與日常工具：三寶瓏最低薪資 UMK 的 2026 與 2027 年數字、周邊縣市比較、印尼盾換新台幣試算，以及海外台灣人可用的免費效率工具。",
+          "intro": [
+            "在印尼生活，錢的事情最需要一個可靠的基準。僱人、談薪水或估算開銷時，當地的縣市最低薪資（UMK）是最常被拿來參考的數字；而印尼盾金額很大，換算成台幣時也容易多看或少看一個零。",
+            "[三寶瓏最低薪資 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)整理了 2026 與 2027 年的數字、周邊縣市比較，頁面下方附有印尼盾換新台幣的試算工具，匯率由你填入當天的牌告匯率。",
+            "如果你是外派或長駐的台灣人，常常要和台灣對時差、寫雙語信件、整理簽證和租約文件，也可以參考[海外台商與駐外工作者的 40 個免費效率 AI 工具](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/)。之後會陸續補上生活費、交通、手機門號與回台航線等主題。"
+          ]
+        },
+        "money": {
+          "name": "金錢與稅務",
+          "desc": "銀行、匯款、稅號與報稅"
+        },
+        "health": {
+          "name": "醫療與保險",
+          "desc": "BPJS、醫院、保險與藥品"
+        },
+        "work": {
+          "name": "工作與勞務",
+          "desc": "工作許可、勞動法規、僱用本地員工"
+        }
+      },
+      "affiliates": {
+        "klook": "Klook 體驗與交通票券",
+        "agoda": "Agoda 住宿",
+        "shopee": "蝦皮購物（台灣）",
+        "esim": "旅用 eSIM / 網卡"
+      },
+      "ui": {
+        "lang_nav": "語言",
+        "home": "首頁",
+        "related": "同類文章",
+        "sources": "資料來源",
+        "updated": "更新：",
+        "read": "讀取：",
+        "topics": "依主題找資料",
+        "latest": "最新文章",
+        "in_category": "本分類文章",
+        "other_categories": "其他分類",
+        "not_found_title": "找不到頁面",
+        "not_found_heading": "找不到這一頁",
+        "back_home": "回首頁",
+        "footer_disclaimer": "本站整理公開資料供參考，<strong>不是法律、稅務或醫療意見</strong>。簽證、費用與法規常變動，請以印尼移民總局、國稅局及駐外館處公告為準；每頁底部列出資料來源與讀取日期。",
+        "footer_affiliate": "聯盟連結揭露：若頁面出現合作連結，您透過連結購買時本站可能獲得佣金，不會增加您的費用。",
+        "affil_go": "前往查看",
+        "affil_commission": "合作連結：您透過此連結消費，本站可能獲得佣金。",
+        "affil_placeholder_hide": "（--prod 建置時此框會自動隱藏）",
+        "calc_title": "印尼盾換新台幣試算",
+        "calc_amount": "金額（IDR）",
+        "calc_amount_ph": "例如 4011616",
+        "calc_rate": "匯率（1 IDR = ? TWD，請自行填入當日牌告匯率）",
+        "calc_rate_ph": "例如 0.002",
+        "calc_empty": "請輸入印尼盾金額與匯率"
+      }
+    },
+    "en": {
+      "native_name": "English",
+      "html_lang": "en",
+      "name": "Indonesia–Taiwan Living Handbook",
+      "tagline": "For Taiwanese people living in Indonesia: visas, stay permits, consular help, and living costs, with official or checkable sources on every page",
+      "home_title": "Indonesia–Taiwan Living Handbook | Visas, stay permits, consular help, and practical guides",
+      "home_description": "For Taiwanese people working, posted, or living in Indonesia: entry visas and visa on arrival, KITAS stay permits, Taipei office consular and emergency help, Semarang wages and living costs, with official sources and check dates on every page.",
+      "home_intro": [
+        "Whether you have just arrived in Indonesia or have already been working here for a while, the same questions tend to come up: should this entry use a visa on arrival or a visa applied for in advance, what to do before a KITAS expires, which office to contact if a passport is about to expire or you face an emergency, and how to convert salary and living costs into New Taiwan dollars. This handbook answers those questions one page at a time, with the conclusion first, then tables, checklists, and official sources.",
+        "The current pages fall into three groups: visas and stay, consular help and emergencies, and daily life and costs. For visas, start with [Visa, KITAS, and KITAP: what is the difference](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/) to separate entry permission from stay permission. For consular help, see [Which office Taiwanese residents of Semarang should contact](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/). For daily life, see [Semarang minimum wage (UMK)](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/) and the converter.",
+        "Visa fees, allowed stays, and local wages in Indonesia all change, so every page lists its sources and the date they were read. Before you pay, file, or sign a contract, check the latest official notice again."
+      ],
+      "categories": {
+        "visa": {
+          "name": "Visas and stay",
+          "desc": "Entry visas, KITAS, KITAP, extensions, and fines",
+          "meta": "Guides for Taiwanese people in Indonesia: entry visas, visa on arrival and e-VOA, how KITAS and KITAP stay permits differ, allowed stay, extensions, and overstay fines, with official sources such as Indonesian Immigration and check dates.",
+          "intro": [
+            "How long you may stay in Indonesia, and whether you may work, depends on which permission you hold. Tourism or a short business trip uses a visa on arrival (B1; the online version is called e-VOA) or a visit visa. Long-term work, accompanying family, or retirement requires a limited stay permit (ITAS, commonly called KITAS). After meeting set conditions, that may later become a permanent stay permit (ITAP, commonly called KITAP).",
+            "If this is your first trip, start with [Visa, KITAS, and KITAP: what is the difference](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/) and use the comparison table for stay limits and fees. If you are leaving from Taiwan, read [Visa on arrival and e-VOA rules for Taiwan passports](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/). If you are already in Indonesia and worried the stay is too short, read [Overstay fines and a pre-departure checklist](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/).",
+            "Two points are easy to mix up: the visa validity period is not the same as the number of days you may stay, so use the expiry date of the permission granted after entry; and a visitor visa does not allow you to work or earn a salary in Indonesia. For a personal case, confirm with the local immigration office (Kantor Imigrasi)."
+          ]
+        },
+        "gov": {
+          "name": "Consular help and emergencies",
+          "desc": "Overseas offices, passports, emergency assistance, holidays",
+          "meta": "If you live in Indonesia and need a passport, a document, or emergency help, should you contact the Taipei office in Jakarta or the office in Surabaya? This section lists each office’s jurisdiction, address, phone numbers, emergency line, consular hours, and holidays.",
+          "intro": [
+            "Taiwan has two offices in Indonesia: the Taipei Economic and Trade Office in Jakarta, and the office in Surabaya. The province you live in decides which office handles your passport and emergency cases. Going to the wrong one can cost a full day of travel.",
+            "Taiwanese people living in Semarang, Central Java, or Jakarta fall under the Jakarta office. Address, phone numbers, consular hours, and holidays are collected in [Which office Taiwanese residents of Semarang should contact for passports and emergencies](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/).",
+            "Save both the consular phone number and the emergency line. They are for different situations: the emergency line is for accidents, robbery, and threats to life; ordinary passport questions should go to the office number during working hours. Before you travel to the office, call to confirm it is open and which documents to bring."
+          ]
+        },
+        "life": {
+          "name": "Daily life and costs",
+          "desc": "City life, prices, wages, transport, and communications",
+          "meta": "Practical costs and tools for living in Indonesia: Semarang city minimum wage (UMK) for 2026 and 2027, nearby regency comparisons, an Indonesian rupiah to New Taiwan dollar calculator, and free productivity tools for Taiwanese people overseas.",
+          "intro": [
+            "Money questions in Indonesia need a reliable baseline. When hiring, negotiating pay, or estimating costs, the local city or regency minimum wage (UMK) is the figure people most often use. Rupiah amounts are large, so it is easy to add or drop a zero when converting to New Taiwan dollars.",
+            "[Semarang minimum wage (UMK)](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/) lists the 2026 and 2027 figures and nearby comparisons. The page also has a rupiah-to-New-Taiwan-dollar calculator; you enter that day’s posted rate yourself.",
+            "If you are posted or based overseas and often need to match time zones with Taiwan, draft bilingual letters, or organise visa and lease papers, see [40 free AI productivity tools for overseas Taiwanese businesspeople and posted workers](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/). Later pages will cover living costs, transport, mobile numbers, and flights back to Taiwan."
+          ]
+        },
+        "money": {
+          "name": "Money and tax",
+          "desc": "Banks, transfers, tax numbers, and filing"
+        },
+        "health": {
+          "name": "Health and insurance",
+          "desc": "BPJS, hospitals, insurance, and medicine"
+        },
+        "work": {
+          "name": "Work and labour",
+          "desc": "Work permits, labour rules, and hiring local staff"
+        }
+      },
+      "affiliates": {
+        "klook": "Klook experiences and transport tickets",
+        "agoda": "Agoda stays",
+        "shopee": "Shopee (Taiwan)",
+        "esim": "Travel eSIM / SIM card"
+      },
+      "ui": {
+        "lang_nav": "Language",
+        "home": "Home",
+        "related": "Related pages",
+        "sources": "Sources",
+        "updated": "Updated: ",
+        "read": "read: ",
+        "topics": "Browse by topic",
+        "latest": "Latest pages",
+        "in_category": "Pages in this section",
+        "other_categories": "Other sections",
+        "not_found_title": "Page not found",
+        "not_found_heading": "This page could not be found",
+        "back_home": "Back to home",
+        "footer_disclaimer": "This site summarises public information for reference. It is <strong>not legal, tax, or medical advice</strong>. Visa rules, fees, and regulations change often. Follow notices from Indonesian Immigration, the tax office, and Taiwan’s overseas offices. Each page lists its sources and the date they were read.",
+        "footer_affiliate": "Affiliate disclosure: if a page shows a partner link, this site may earn a commission when you buy through that link, at no extra cost to you.",
+        "affil_go": "View offer",
+        "affil_commission": "Partner link: this site may earn a commission if you buy through this link.",
+        "affil_placeholder_hide": "(this box is hidden in a --prod build)",
+        "calc_title": "Indonesian rupiah to New Taiwan dollar calculator",
+        "calc_amount": "Amount (IDR)",
+        "calc_amount_ph": "e.g. 4011616",
+        "calc_rate": "Rate (1 IDR = ? TWD; enter today’s posted rate yourself)",
+        "calc_rate_ph": "e.g. 0.002",
+        "calc_empty": "Enter a rupiah amount and an exchange rate"
+      }
+    },
+    "id": {
+      "native_name": "Bahasa Indonesia",
+      "html_lang": "id",
+      "name": "Buku Panduan Hidup Taiwan–Indonesia",
+      "tagline": "Untuk orang Taiwan yang tinggal di Indonesia: visa, izin tinggal, urusan konsuler, dan biaya hidup, setiap halaman disertai sumber resmi atau yang dapat dicek",
+      "home_title": "Buku Panduan Hidup Taiwan–Indonesia | Visa, izin tinggal, urusan konsuler, dan panduan praktis",
+      "home_description": "Untuk orang Taiwan yang bekerja, ditugaskan, atau tinggal lama di Indonesia: visa masuk dan visa on arrival, izin tinggal KITAS, layanan konsuler dan darurat kantor Taipei, upah serta biaya hidup Semarang, setiap halaman disertai sumber resmi dan tanggal pengecekan.",
+      "home_intro": [
+        "Baru tiba di Indonesia, atau sudah bekerja di sini beberapa waktu, pertanyaan yang paling sering muncul biasanya sama: masuk kali ini pakai visa on arrival atau visa yang diajukan lebih dulu, apa yang harus dilakukan sebelum KITAS habis, kantor mana yang dihubungi jika paspor hampir kedaluwarsa atau terjadi keadaan darurat, serta bagaimana mengubah gaji dan biaya hidup ke dolar Taiwan baru. Buku panduan ini menyusun jawaban per halaman, kesimpulan lebih dulu, lalu tabel, daftar periksa, dan sumber resmi.",
+        "Isi saat ini terbagi tiga: visa dan izin tinggal, urusan konsuler dan darurat, serta kehidupan dan biaya. Untuk visa, mulai dari [Visa, KITAS, dan KITAP: apa bedanya](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/) agar izin masuk dan izin tinggal tidak tertukar. Untuk urusan konsuler, lihat [Kantor mana yang harus dihubungi orang Taiwan di Semarang](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/). Untuk kehidupan sehari-hari, lihat [Upah minimum Semarang (UMK)](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/) beserta alat hitungnya.",
+        "Biaya visa, lama tinggal, dan upah daerah di Indonesia bisa berubah, jadi setiap halaman mencantumkan sumber dan tanggal bacanya. Sebelum membayar, mengajukan berkas, atau menandatangani kontrak, cocokkan lagi dengan pengumuman resmi terbaru."
+      ],
+      "categories": {
+        "visa": {
+          "name": "Visa dan izin tinggal",
+          "desc": "Visa masuk, KITAS, KITAP, perpanjangan, dan denda",
+          "meta": "Panduan untuk orang Taiwan di Indonesia: visa masuk, visa on arrival dan e-VOA, perbedaan izin tinggal KITAS dan KITAP, lama tinggal, cara perpanjang, dan denda overstay, setiap halaman disertai sumber resmi seperti Imigrasi dan tanggal pengecekan.",
+          "intro": [
+            "Berapa lama Anda boleh tinggal di Indonesia, dan apakah boleh bekerja, bergantung pada izin yang dipegang. Wisata atau urusan singkat memakai visa on arrival (B1; versi daringnya disebut e-VOA) atau visa kunjungan. Kerja jangka panjang, mendampingi keluarga, atau pensiun memerlukan izin tinggal terbatas (ITAS, yang biasa disebut KITAS). Setelah memenuhi syarat tertentu, izin itu baru mungkin diubah menjadi izin tinggal tetap (ITAP, yang biasa disebut KITAP).",
+            "Jika baru pertama kali datang, baca dulu [Visa, KITAS, dan KITAP: apa bedanya](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/) dan gunakan tabel untuk melihat batas tinggal serta biaya. Jika berangkat dari Taiwan, lihat [Aturan visa on arrival dan e-VOA untuk paspor Taiwan](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/). Jika sudah masuk dan khawatir masa tinggal kurang, lihat [Denda overstay dan daftar periksa sebelum keluar](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/).",
+            "Dua hal paling mudah tertukar: masa berlaku visa tidak sama dengan jumlah hari yang boleh ditinggali, jadi patokan utamanya adalah tanggal habis izin setelah masuk; selain itu, visa kunjungan tidak boleh dipakai untuk bekerja atau menerima gaji di Indonesia. Untuk kasus pribadi, tanyakan langsung ke Kantor Imigrasi setempat."
+          ]
+        },
+        "gov": {
+          "name": "Urusan konsuler dan darurat",
+          "desc": "Kantor perwakilan, paspor, bantuan darurat, hari libur",
+          "meta": "Orang Taiwan yang tinggal di Indonesia dan perlu mengurus paspor, dokumen, atau keadaan darurat: ke kantor Taipei di Jakarta atau kantor di Surabaya? Bagian ini merangkum wilayah kerja, alamat, telepon, saluran darurat, jam layanan konsuler, dan hari libur kedua kantor.",
+          "intro": [
+            "Taiwan memiliki dua kantor di Indonesia: Kantor Dagang dan Ekonomi Taipei di Jakarta, serta kantor di Surabaya. Provinsi tempat tinggal menentukan kantor mana yang menangani paspor dan keadaan darurat. Salah kantor bisa menghabiskan satu hari perjalanan.",
+            "Orang Taiwan yang tinggal di Semarang, Jawa Tengah, atau Jakarta termasuk wilayah kantor Jakarta. Alamat, telepon, jam layanan konsuler, dan hari libur disusun di [Kantor mana yang harus dihubungi orang Taiwan di Semarang untuk paspor dan bantuan darurat](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/).",
+            "Simpan nomor urusan konsuler dan saluran bantuan darurat secara terpisah. Saluran darurat hanya untuk kecelakaan, perampokan, dan ancaman terhadap nyawa; pertanyaan paspor biasa ditanyakan ke nomor kantor pada jam kerja. Sebelum berangkat, telepon dulu untuk memastikan kantor buka dan dokumen apa yang harus dibawa."
+          ]
+        },
+        "life": {
+          "name": "Kehidupan dan biaya",
+          "desc": "Kehidupan kota, harga, upah, transportasi, dan komunikasi",
+          "meta": "Biaya nyata dan alat sehari-hari untuk hidup di Indonesia: UMK Kota Semarang tahun 2026 dan 2027, perbandingan kabupaten/kota sekitar, kalkulator rupiah ke dolar Taiwan baru, serta alat produktivitas gratis untuk orang Taiwan di luar negeri.",
+          "intro": [
+            "Soal uang di Indonesia paling butuh patokan yang andal. Saat merekrut, menawar gaji, atau memperkirakan pengeluaran, upah minimum kabupaten/kota (UMK) setempat adalah angka yang paling sering dipakai. Nominal rupiah besar, jadi saat diubah ke dolar Taiwan baru mudah kelebihan atau kekurangan satu nol.",
+            "[Upah minimum Semarang (UMK)](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/) merangkum angka 2026 dan 2027 serta perbandingan daerah sekitar. Di bagian bawah halaman ada kalkulator rupiah ke dolar Taiwan baru; kurs diisi sendiri sesuai kurs yang diumumkan hari itu.",
+            "Jika Anda ditugaskan atau menetap di luar negeri dan sering harus menyelaraskan zona waktu dengan Taiwan, menulis surat dwibahasa, atau merapikan berkas visa dan sewa, lihat juga [40 alat AI produktivitas gratis untuk pengusaha dan pekerja Taiwan di luar negeri](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/). Topik biaya hidup, transportasi, nomor ponsel, dan rute pulang ke Taiwan akan ditambah kemudian."
+          ]
+        },
+        "money": {
+          "name": "Uang dan pajak",
+          "desc": "Bank, transfer, NPWP, dan pelaporan pajak"
+        },
+        "health": {
+          "name": "Kesehatan dan asuransi",
+          "desc": "BPJS, rumah sakit, asuransi, dan obat"
+        },
+        "work": {
+          "name": "Kerja dan ketenagakerjaan",
+          "desc": "Izin kerja, aturan ketenagakerjaan, dan mempekerjakan karyawan lokal"
+        }
+      },
+      "affiliates": {
+        "klook": "Klook: pengalaman dan tiket transportasi",
+        "agoda": "Agoda: penginapan",
+        "shopee": "Shopee (Taiwan)",
+        "esim": "eSIM / kartu SIM perjalanan"
+      },
+      "ui": {
+        "lang_nav": "Bahasa",
+        "home": "Beranda",
+        "related": "Artikel terkait",
+        "sources": "Sumber",
+        "updated": "Diperbarui: ",
+        "read": "dibaca: ",
+        "topics": "Cari menurut topik",
+        "latest": "Artikel terbaru",
+        "in_category": "Artikel di bagian ini",
+        "other_categories": "Bagian lain",
+        "not_found_title": "Halaman tidak ditemukan",
+        "not_found_heading": "Halaman ini tidak ditemukan",
+        "back_home": "Kembali ke beranda",
+        "footer_disclaimer": "Situs ini merangkum informasi publik sebagai bahan rujukan. Ini <strong>bukan nasihat hukum, pajak, atau medis</strong>. Aturan visa, biaya, dan peraturan sering berubah. Ikuti pengumuman Imigrasi, kantor pajak, dan kantor perwakilan Taiwan. Setiap halaman mencantumkan sumber dan tanggal bacanya.",
+        "footer_affiliate": "Pengungkapan tautan afiliasi: jika halaman menampilkan tautan mitra, situs ini mungkin mendapat komisi saat Anda membeli melalui tautan itu, tanpa biaya tambahan bagi Anda.",
+        "affil_go": "Lihat penawaran",
+        "affil_commission": "Tautan mitra: situs ini mungkin mendapat komisi jika Anda berbelanja melalui tautan ini.",
+        "affil_placeholder_hide": "(kotak ini disembunyikan pada build --prod)",
+        "calc_title": "Kalkulator rupiah ke dolar Taiwan baru",
+        "calc_amount": "Jumlah (IDR)",
+        "calc_amount_ph": "misalnya 4011616",
+        "calc_rate": "Kurs (1 IDR = ? TWD; isi sendiri kurs yang diumumkan hari itu)",
+        "calc_rate_ph": "misalnya 0.002",
+        "calc_empty": "Masukkan jumlah rupiah dan kurs"
+      }
+    },
+    "ja": {
+      "native_name": "日本語",
+      "html_lang": "ja",
+      "name": "インドネシア台湾人生活ハンドブック",
+      "tagline": "インドネシアに住む台湾人向け：ビザ、在留、領事、生活費。各ページに公式または確認できる出典を付けています",
+      "home_title": "インドネシア台湾人生活ハンドブック｜ビザ、在留、領事、現地生活の実用ガイド",
+      "home_description": "インドネシアで働く、駐在する、長く住む台湾人向け。入国ビザと到着ビザ、KITAS在留、台北駐インドネシア経済貿易代表処の領事・緊急支援、スマランの賃金と生活費を整理し、各ページに公式出典と確認日を付けています。",
+      "home_intro": [
+        "インドネシアに着いたばかりでも、すでにしばらく働いていても、つまずきやすいのは同じ種類の問いです。今回の入国は到着ビザか事前申請のビザか、KITASの期限前に何をするか、パスポートの期限が近いときや緊急時にどの館処へ連絡するか、給料や生活費をどう新台湾ドルに換算するか。このハンドブックはそうした問いを1ページずつ整理し、先に結論、続けて表、チェックリスト、公式の出典を示します。",
+        "現在の内容は、ビザと在留、領事と緊急、生活と費用の3つに分かれています。ビザはまず[ビザ、KITAS、KITAPの違い](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)を読み、入国許可と在留許可の違いを確認してください。領事は[スマラン在住の台湾人が連絡すべき館処](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)、生活は[スマラン最低賃金 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)と換算ツールがあります。",
+        "インドネシアのビザ費用、滞在日数、各地の賃金は変わります。そのため各ページの末尾に出典と閲覧日を載せています。支払い、申請、契約の前に、公式の最新発表をもう一度確認してください。"
+      ],
+      "categories": {
+        "visa": {
+          "name": "ビザと在留",
+          "desc": "入国ビザ、KITAS、KITAP、延長と罰金",
+          "meta": "インドネシアにいる台湾人向けに、入国ビザ、到着ビザとe-VOA、KITASとKITAPの違い、滞在日数、延長方法、不法滞在の罰金を整理。各ページにインドネシア入国管理局などの公式出典と確認日を付けています。",
+          "intro": [
+            "インドネシアにどれだけ滞在できるか、働けるかどうかは、持っている許可の種類で決まります。観光や短期の公用は到着ビザ（B1。オンライン申請はe-VOA）または滞在ビザです。長期の就労、家族の帯同、退職後の長期滞在には期限付き在留許可（ITAS。通称KITAS）が必要で、一定の条件を満たしたあとで永住許可（ITAP。通称KITAP）に切り替えられる可能性があります。",
+            "初めて来る人は、まず[ビザ、KITAS、KITAPの違い](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)を読み、表で各許可の滞在期限と費用を確認してください。台湾から出発する人は[台湾パスポートでインドネシアに入国する際の到着ビザとe-VOA](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/)を、すでに入国して滞在日数が足りるか心配な人は[不法滞在の罰金と出国前チェックリスト](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/)を見てください。",
+            "混同しやすい点が2つあります。ビザの有効期間は滞在できる日数と同じではなく、入国後に付与された許可の期限が基準です。また、訪問ビザではインドネシアで働いたり給与を受け取ったりできません。個別の事情は、所在地の入国管理局（Kantor Imigrasi）に直接確認してください。"
+          ]
+        },
+        "gov": {
+          "name": "領事と緊急",
+          "desc": "在外館処、パスポート、緊急支援、休日",
+          "meta": "インドネシア在住の台湾人がパスポート、文書証明、緊急時に連絡すべきなのはジャカルタの代表処かスラバヤ事務所か。両館処の管轄、住所、電話、緊急専用線、領事受付時間、休日をまとめています。",
+          "intro": [
+            "台湾はインドネシアに2つの館処を置いています。ジャカルタの駐インドネシア代表処と、スラバヤの事務所です。どの州に住むかで、パスポートと緊急案件を扱う館処が決まります。違う館処へ行くと、移動だけで一日を使います。",
+            "スマラン、中部ジャワ、ジャカルタに住む台湾人は、駐インドネシア代表処の管轄です。住所、電話、領事受付時間、休日は[スマラン在住の台湾人は、パスポートと緊急支援でどの館処に連絡すべきか](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)にまとめています。",
+            "代表処の領事電話と緊急支援専用線は、用途が違うので分けて保存してください。緊急専用線は交通事故、強盗、生命に関わる状況だけを扱い、通常のパスポートの質問は勤務時間中に事務所の電話へかけてください。出かける前に、その日開いているか、必要な書類は何かを電話で確認してください。"
+          ]
+        },
+        "life": {
+          "name": "生活と費用",
+          "desc": "都市生活、物価、賃金、交通と通信",
+          "meta": "インドネシア生活の実際の費用と日常ツール。スマラン最低賃金 UMKの2026年と2027年の数字、周辺県市との比較、インドネシアルピアから新台湾ドルへの試算、海外の台湾人が使える無料の効率化ツールを整理しています。",
+          "intro": [
+            "インドネシアで暮らすとき、お金の話には信頼できる基準が必要です。雇う、給料を交渉する、支出を見積もるとき、現地の県市最低賃金（UMK）が最もよく参照されます。ルピアは桁が大きいので、新台湾ドルに換算するときにゼロを一つ多く見たり少なく見たりしがちです。",
+            "[スマラン最低賃金 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)は2026年と2027年の数字、周辺県市との比較をまとめています。ページ下部にルピアから新台湾ドルへの試算ツールがあり、為替はその日の公示レートを自分で入力します。",
+            "駐在や長期滞在で、台湾との時差合わせ、二言語の手紙、ビザや賃貸書類の整理が必要な人は、[海外の台湾企業関係者と駐在員向け無料AI効率化ツール40選](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/)も参考になります。生活費、交通、携帯番号、台湾への航空路線は今後追加します。"
+          ]
+        },
+        "money": {
+          "name": "お金と税務",
+          "desc": "銀行、送金、納税者番号と申告"
+        },
+        "health": {
+          "name": "医療と保険",
+          "desc": "BPJS、病院、保険と薬"
+        },
+        "work": {
+          "name": "仕事と労務",
+          "desc": "就労許可、労働法規、現地従業員の雇用"
+        }
+      },
+      "affiliates": {
+        "klook": "Klook 体験と交通チケット",
+        "agoda": "Agoda 宿泊",
+        "shopee": "Shopee（台湾）",
+        "esim": "旅行用 eSIM / SIMカード"
+      },
+      "ui": {
+        "lang_nav": "言語",
+        "home": "ホーム",
+        "related": "同じ分類の記事",
+        "sources": "出典",
+        "updated": "更新：",
+        "read": "閲覧：",
+        "topics": "テーマから探す",
+        "latest": "最新の記事",
+        "in_category": "この分類の記事",
+        "other_categories": "ほかの分類",
+        "not_found_title": "ページが見つかりません",
+        "not_found_heading": "このページは見つかりません",
+        "back_home": "ホームに戻る",
+        "footer_disclaimer": "本サイトは公開情報を参考用に整理したもので、<strong>法律・税務・医療の助言ではありません</strong>。ビザ、費用、法規はよく変わります。インドネシア入国管理局、税務当局、在外館処の発表を優先してください。各ページ末尾に出典と閲覧日を載せています。",
+        "footer_affiliate": "アフィリエイト開示：ページに提携リンクがある場合、そのリンク経由で購入すると当サイトが手数料を受け取ることがあります。購入者の負担は増えません。",
+        "affil_go": "詳細を見る",
+        "affil_commission": "提携リンク：このリンク経由で購入すると、当サイトが手数料を受け取ることがあります。",
+        "affil_placeholder_hide": "（--prod ビルドではこの枠は自動で非表示になります）",
+        "calc_title": "インドネシアルピアから新台湾ドルへの試算",
+        "calc_amount": "金額（IDR）",
+        "calc_amount_ph": "例 4011616",
+        "calc_rate": "為替（1 IDR = ? TWD。当日の公示レートを自分で入力）",
+        "calc_rate_ph": "例 0.002",
+        "calc_empty": "ルピアの金額と為替を入力してください"
+      }
+    },
+    "pt-BR": {
+      "native_name": "Português (Brasil)",
+      "html_lang": "pt-BR",
+      "name": "Manual de vida Indonésia–Taiwan",
+      "tagline": "Para pessoas de Taiwan que vivem na Indonésia: vistos, autorizações de permanência, atendimento consular e custo de vida, com fontes oficiais ou verificáveis em cada página",
+      "home_title": "Manual de vida Indonésia–Taiwan | Vistos, permanência, atendimento consular e guias práticos",
+      "home_description": "Para pessoas de Taiwan que trabalham, foram destacadas ou moram na Indonésia: vistos de entrada e visto na chegada, permanência KITAS, atendimento consular e de emergência do escritório de Taipei, salários e custo de vida em Semarang, com fontes oficiais e datas de conferência em cada página.",
+      "home_intro": [
+        "Quem acabou de chegar à Indonésia, ou já trabalha aqui há algum tempo, costuma travar nas mesmas perguntas: nesta entrada, visto na chegada ou visto pedido antes; o que fazer antes do KITAS vencer; qual escritório procurar se o passaporte está perto de vencer ou se houver uma emergência; e como converter salário e custo de vida para o novo dólar taiwanês. Este manual organiza essas perguntas página a página, com a conclusão primeiro e, em seguida, tabelas, listas de conferência e fontes oficiais.",
+        "O conteúdo atual se divide em três grupos: vistos e permanência, atendimento consular e emergências, e vida cotidiana e custos. Em vistos, comece por [Visto, KITAS e KITAP: qual é a diferença](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/) para separar permissão de entrada e permissão de permanência. Em atendimento consular, veja [Qual escritório as pessoas de Taiwan em Semarang devem procurar](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/). Em vida cotidiana, veja o [salário mínimo de Semarang (UMK)](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/) e a calculadora.",
+        "Taxas de visto, prazos de permanência e salários locais na Indonésia mudam, por isso cada página lista as fontes e a data em que foram lidas. Antes de pagar, protocolar ou assinar um contrato, confira de novo o aviso oficial mais recente."
+      ],
+      "categories": {
+        "visa": {
+          "name": "Vistos e permanência",
+          "desc": "Vistos de entrada, KITAS, KITAP, prorrogações e multas",
+          "meta": "Guias para pessoas de Taiwan na Indonésia: vistos de entrada, visto na chegada e e-VOA, diferença entre as autorizações KITAS e KITAP, prazo de permanência, prorrogação e multa por excesso de permanência, com fontes oficiais como a Imigração da Indonésia e datas de conferência.",
+          "intro": [
+            "Quanto tempo você pode ficar na Indonésia, e se pode trabalhar, depende da autorização que você tem. Turismo ou viagem curta de trabalho usa visto na chegada (B1; a versão online chama-se e-VOA) ou visto de visita. Trabalho de longo prazo, acompanhamento da família ou aposentadoria exige autorização de permanência limitada (ITAS, o conhecido KITAS). Depois de cumprir condições definidas, ela pode passar a autorização de permanência permanente (ITAP, o conhecido KITAP).",
+            "Na primeira viagem, leia primeiro [Visto, KITAS e KITAP: qual é a diferença](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/) e use a tabela para ver prazos e taxas. Quem sai de Taiwan pode ler [Regras de visto na chegada e e-VOA para passaporte de Taiwan](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/taiwan-passport-visa-on-arrival/). Quem já entrou e teme que o prazo seja curto pode ler [Multas por excesso de permanência e lista de conferência antes da saída](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/).",
+            "Dois pontos se confundem com facilidade: a validade do visto não é o mesmo que o número de dias de permanência, então vale a data de vencimento da autorização dada após a entrada; e visto de visitante não permite trabalhar nem receber salário na Indonésia. Em caso pessoal, confirme com o escritório de imigração local (Kantor Imigrasi)."
+          ]
+        },
+        "gov": {
+          "name": "Atendimento consular e emergências",
+          "desc": "Escritórios no exterior, passaportes, assistência de emergência, feriados",
+          "meta": "Quem mora na Indonésia e precisa de passaporte, documento ou ajuda de emergência deve procurar o escritório de Taipei em Jacarta ou o de Surabaya? Esta seção reúne a jurisdição, o endereço, os telefones, a linha de emergência, o horário consular e os feriados dos dois escritórios.",
+          "intro": [
+            "Taiwan tem dois escritórios na Indonésia: o Escritório Econômico e Comercial de Taipei em Jacarta e o escritório em Surabaya. A província em que você mora define qual escritório cuida do passaporte e das emergências. Ir ao escritório errado pode custar um dia inteiro de viagem.",
+            "Pessoas de Taiwan que moram em Semarang, Java Central ou Jacarta ficam sob o escritório de Jacarta. Endereço, telefones, horário consular e feriados estão em [Qual escritório as pessoas de Taiwan em Semarang devem procurar para passaporte e emergência](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/).",
+            "Guarde o telefone consular e a linha de emergência separados, porque servem a situações diferentes: a linha de emergência atende acidente, assalto e risco de vida; dúvidas comuns de passaporte devem ir ao telefone do escritório no horário de expediente. Antes de ir, ligue para confirmar se o escritório abre naquele dia e quais documentos levar."
+          ]
+        },
+        "life": {
+          "name": "Vida cotidiana e custos",
+          "desc": "Vida na cidade, preços, salários, transporte e comunicação",
+          "meta": "Custos reais e ferramentas do dia a dia na Indonésia: salário mínimo municipal (UMK) de Semarang em 2026 e 2027, comparação com municípios vizinhos, calculadora de rupia para novo dólar taiwanês e ferramentas gratuitas de produtividade para pessoas de Taiwan no exterior.",
+          "intro": [
+            "Questões de dinheiro na Indonésia precisam de uma base confiável. Ao contratar, negociar salário ou estimar gastos, o salário mínimo municipal ou distrital (UMK) é o número mais usado. Valores em rupia são altos, então é fácil incluir ou perder um zero na conversão para o novo dólar taiwanês.",
+            "[Salário mínimo de Semarang (UMK)](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/) reúne os números de 2026 e 2027 e a comparação com municípios vizinhos. No fim da página há uma calculadora de rupia para novo dólar taiwanês; você informa a taxa publicada do dia.",
+            "Se você foi destacado ou mora no exterior e precisa acertar fuso com Taiwan, redigir cartas bilíngues ou organizar papéis de visto e aluguel, veja também [40 ferramentas gratuitas de IA para empresários e trabalhadores de Taiwan no exterior](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/). Depois entram custo de vida, transporte, chip de celular e voos de volta a Taiwan."
+          ]
+        },
+        "money": {
+          "name": "Dinheiro e impostos",
+          "desc": "Bancos, transferências, número fiscal e declaração"
+        },
+        "health": {
+          "name": "Saúde e seguro",
+          "desc": "BPJS, hospitais, seguro e medicamentos"
+        },
+        "work": {
+          "name": "Trabalho e legislação trabalhista",
+          "desc": "Permissão de trabalho, regras trabalhistas e contratação local"
+        }
+      },
+      "affiliates": {
+        "klook": "Klook: experiências e passagens",
+        "agoda": "Agoda: hospedagem",
+        "shopee": "Shopee (Taiwan)",
+        "esim": "eSIM / chip de viagem"
+      },
+      "ui": {
+        "lang_nav": "Idioma",
+        "home": "Início",
+        "related": "Páginas relacionadas",
+        "sources": "Fontes",
+        "updated": "Atualizado: ",
+        "read": "lido em: ",
+        "topics": "Buscar por tema",
+        "latest": "Páginas recentes",
+        "in_category": "Páginas desta seção",
+        "other_categories": "Outras seções",
+        "not_found_title": "Página não encontrada",
+        "not_found_heading": "Esta página não foi encontrada",
+        "back_home": "Voltar ao início",
+        "footer_disclaimer": "Este site resume informações públicas para consulta. <strong>Não é orientação jurídica, tributária nem médica</strong>. Regras de visto, taxas e normas mudam com frequência. Siga os avisos da Imigração da Indonésia, da Receita e dos escritórios de Taiwan no exterior. Cada página lista as fontes e a data em que foram lidas.",
+        "footer_affiliate": "Divulgação de links de afiliado: se a página mostrar um link de parceiro, este site pode receber comissão quando você compra por esse link, sem custo extra para você.",
+        "affil_go": "Ver oferta",
+        "affil_commission": "Link de parceiro: este site pode receber comissão se você comprar por este link.",
+        "affil_placeholder_hide": "(esta caixa some na compilação --prod)",
+        "calc_title": "Calculadora de rupia indonésia para novo dólar taiwanês",
+        "calc_amount": "Valor (IDR)",
+        "calc_amount_ph": "ex.: 4011616",
+        "calc_rate": "Taxa (1 IDR = ? TWD; informe a taxa publicada do dia)",
+        "calc_rate_ph": "ex.: 0.002",
+        "calc_empty": "Informe o valor em rupia e a taxa de câmbio"
+      }
+    }
+  }
 }
