@@ -26,7 +26,7 @@
 | 19 | grab-gojek-semarang | life | 三寶瓏叫車：Grab 與 Gojek 實用指南 | todo |
 | 20 | sim-card-esim-indonesia | life | 印尼手機卡與 eSIM：怎麼選、怎麼儲值 | todo |
 | 21 | flights-semarang-taiwan | life | 從三寶瓏回台灣的航線與轉機整理 | todo |
-| 22 | indonesia-public-holidays-2027 | life | 2027 印尼國定假日與請假規劃 | todo |
+| 22 | indonesia-public-holidays-2027 | life | 2027 印尼國定假日與請假規劃 | done |
 | 23 | semarang-taiwanese-food-groceries | life | 三寶瓏買得到台灣食材的地方 | todo |
 | 24 | thr-religious-holiday-allowance | work | THR 宗教節日津貼怎麼算 | todo |
 | 25 | bpjs-ketenagakerjaan-employer | work | 雇主的 BPJS 勞工社保負擔 | todo |
