@@ -1,37 +1,53 @@
-# 印尼台灣人生活手冊 — static site v1
+# Indonesia–Taiwan Living Handbook — static site v1
 
-Python-3-stdlib static generator. No dependencies, no network calls, nothing deployed.
+Languages: [English](README.md) · [繁體中文](README.zh-Hant.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [Português (Brasil)](README.pt-BR.md)
+
+Python-3-stdlib static generator. No dependencies, no network calls, nothing deployed by this README.
 
 ```
-niche-site/
-├── site.json            site name, categories, base_path, affiliate placeholders
-├── build.py             generator (build / --prod / new / next / check)
-├── assets/              style.css, calc.js (IDR->TWD calculator; user types the rate)
+indo-taiwan-handbook/
+├── site.json                 shared settings plus i18n copy for 5 languages
+├── build.py                  generator (build / --prod / new / next / check)
+├── assets/                   style.css, calc.js (IDR->TWD calculator; user types the rate)
 ├── content/
-│   ├── PLAN.md          30-page plan; status column todo/done
-│   └── <category>/<slug>.md   one file per page
-├── deploy-templates/    GitHub Pages workflow (inactive template)
-└── public/              build output (git-ignored, rebuildable)
+│   ├── PLAN.md               30-page plan; status column todo/done
+│   └── <lang>/<category>/<slug>.md
+│                             one file per page per language
+│                             lang = zh-Hant | en | id | ja | pt-BR
+├── deploy-templates/         GitHub Pages workflow (inactive template)
+└── public/                   build output (git-ignored, rebuildable)
 ```
+
+Default language is Traditional Chinese (`zh-Hant`). Those pages keep the original URLs, for example `/visa/visa-vs-kitas-vs-kitap/`. Other languages use a prefix: `/en/`, `/id/`, `/ja/`, `/pt-BR/`. Every generated page has a language switcher.
 
 ## Add one new page per night (routine recipe)
 
 1. `python3 build.py next` -> prints the next `todo` row of `content/PLAN.md`.
-2. `python3 build.py new --category <cat> --slug <slug> --title "<title>"` -> creates a stub.
+2. `python3 build.py new --category <cat> --slug <slug> --title "<title>"` -> creates stubs in all 5 languages.
 3. Research with WebSearch/WebFetch. Prefer official sources (immigration, MOFA, tax office, government gazettes), then reputable secondary ones.
    - Every number must appear in a listed source. If two sources disagree, show both and say so (see the ITAP fee note in `visa-vs-kitas-vs-kitap.md`).
-   - If something cannot be verified, write "待查證" — never fill the gap.
-   - Write in Traditional Chinese, answer first (結論), then detail.
-4. Fill the front matter: `description` (<=120 chars), `updated` (today), `affiliate:` (comma list of keys from `site.json`, or empty), and `sources:` as `- title | url | read-date`.
+   - If something cannot be verified, write the local equivalent of “unverified” — never fill the gap.
+   - Write the Traditional Chinese page first: answer first (結論), then detail. Then translate the same facts into en, id, ja, and pt-BR.
+4. Fill the front matter in every language: `description` (<=120 chars), `updated` (today), `affiliate:` (comma list of keys from `site.json`, or empty), and `sources:` as `- title | url | read-date`. Source URLs and read dates must match across languages.
 5. Edit `PLAN.md`: set the row to `done`.
-6. `python3 build.py check` (fails on missing sources, bad fields, leftover `TODO`), then `python3 build.py` and open `public/index.html` to eyeball it.
+6. `python3 build.py check` (fails on missing sources, bad fields, leftover `TODO`, or a missing translation), then `python3 build.py` and open `public/index.html` to eyeball it. Also open `/en/`, `/id/`, `/ja/`, and `/pt-BR/`.
 7. Publish step (only after Rock approved hosting): commit + push to `main`; the Pages workflow builds with `--prod`.
 
 Markdown subset supported: `##`/`###`, paragraphs, `- ` lists, `|` tables, `> ` callouts, `**bold**`, `[text](https://url)`, and `{{calc:idr-twd}}` for the calculator.
 
+## How to regenerate
+
+```
+python3 build.py check
+python3 build.py
+python3 build.py --prod
+```
+
+`check` validates every language folder. `build` writes `public/` for all 5 languages. `--prod` hides empty affiliate placeholders.
+
 ## Affiliate placeholders
 
-`site.json -> affiliates` has `klook`, `agoda`, `shopee`, `esim` with empty `url`.
+`site.json -> affiliates` has `klook`, `agoda`, `shopee`, `esim` with empty `url`. Labels are translated in `site.json -> i18n.<lang>.affiliates`.
 - Dev build: empty ones render as a dashed red **[AFFILIATE PLACEHOLDER]** box so you can see where they go.
 - `--prod` build: empty ones are hidden; filled ones render with `rel="sponsored"` and a disclosure line. The footer already carries a general disclosure.
 - Nothing is signed up. Rock must apply himself (Shopee Affiliate, Klook, Agoda Partners) and paste the tracking links. Note Shopee does not pay on some categories (e-tickets, phones, etc.) — see the Shopee seller help centre.

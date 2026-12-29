@@ -2,6 +2,7 @@
 
 狀態：`done` 已發布、`todo` 待寫。`python3 build.py next` 會印出第一個 todo。
 規則：每頁至少 1 個可查證來源；數字必須能在來源找到；查不到就寫「待查證」，不要補。
+每一頁都要有 5 種語言檔：`content/zh-Hant/`、`content/en/`、`content/id/`、`content/ja/`、`content/pt-BR/`。`build.py check` 會在缺譯文時失敗。
 
 | # | slug | category | title | status |
 | --- | --- | --- | --- | --- |
