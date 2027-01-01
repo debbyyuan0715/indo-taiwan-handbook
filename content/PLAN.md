@@ -28,7 +28,7 @@
 | 21 | flights-semarang-taiwan | life | 從三寶瓏回台灣的航線與轉機整理 | todo |
 | 22 | indonesia-public-holidays-2027 | life | 2027 印尼國定假日與請假規劃 | done |
 | 23 | semarang-taiwanese-food-groceries | life | 三寶瓏買得到台灣食材的地方 | todo |
-| 24 | thr-religious-holiday-allowance | work | THR 宗教節日津貼怎麼算 | todo |
+| 24 | thr-religious-holiday-allowance | work | THR 宗教節日津貼怎麼算 | done |
 | 25 | bpjs-ketenagakerjaan-employer | work | 雇主的 BPJS 勞工社保負擔 | todo |
 | 26 | indonesia-labor-contract-pkwt-pkwtt | work | 勞動契約 PKWT 與 PKWTT 差在哪 | todo |
 | 27 | indonesia-working-hours-overtime | work | 工時與加班費規定 | todo |

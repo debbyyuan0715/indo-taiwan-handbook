@@ -97,6 +97,7 @@ sources:
 
 ## 相關閱讀
 
+- [2027 印尼 THR 宗教節日津貼怎麼算](https://debbyyuan0715.github.io/indo-taiwan-handbook/work/thr-religious-holiday-allowance/)
 - [三寶瓏最低薪資 UMK](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/semarang-minimum-wage-umk-2026-2027/)
 - [印尼逾期居留罰款與出境前檢查表](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/overstay-fines-checklist/)
 - [住三寶瓏的台灣人，護照與急難救助該找哪個館處](https://debbyyuan0715.github.io/indo-taiwan-handbook/gov/teco-jakarta-semarang-consular/)

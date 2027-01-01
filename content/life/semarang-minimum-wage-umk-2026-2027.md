@@ -61,6 +61,7 @@ UpToGo 整理的印尼勞動規定指出：企業必須發放相當於一個月�
 
 ## 相關閱讀
 
+- [2027 印尼 THR 宗教節日津貼怎麼算](https://debbyyuan0715.github.io/indo-taiwan-handbook/work/thr-religious-holiday-allowance/)
 - 在印尼工作需要的居留許可，看[印尼簽證、KITAS、KITAP 差在哪](https://debbyyuan0715.github.io/indo-taiwan-handbook/visa/visa-vs-kitas-vs-kitap/)。
 - 外派生活中整理信件、行程與文件的工具，看[海外台商與駐外工作者的 40 個免費效率 AI 工具](https://debbyyuan0715.github.io/indo-taiwan-handbook/life/overseas-taiwanese-free-ai-productivity-tools/)。
 

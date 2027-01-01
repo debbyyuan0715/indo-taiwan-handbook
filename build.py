@@ -268,7 +268,7 @@ def build(prod=False):
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"],
                "url": abs_url(""), "description": SITE.get("home_description", SITE["tagline"]), "inLanguage": SITE["lang"]}
     (OUT / "index.html").write_text(layout(SITE.get("home_title", SITE["name"]), SITE.get("home_description", SITE["tagline"]), body, "", ld=[site_ld]), encoding="utf-8")
-    (OUT / "404.html").write_text(layout("找不到頁面", "找不到頁面", '<div class="hero"><h1>找不到這一頁</h1><p><a href="%s">回首頁</a></p></div>' % href(""), "404.html", noindex=True), encoding="utf-8")
+    (OUT / "404.html").write_text(layout("找不到頁面", "找不到頁面", '<div class="hero"><h1>找不到這一頁</h1><p><a href="%s">回首頁</a></p></div>' % href(""), "404.html", ld=[{"@context": "https://schema.org", "@type": "WebPage", "name": "找不到頁面", "inLanguage": SITE["lang"]}], noindex=True), encoding="utf-8")
     entries = [("", max(p["updated"] for p in pages))]
     for k in SITE["categories"]:
         if k not in USED_CATS:
